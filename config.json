@@ -1,0 +1,10 @@
+{
+    "length": 1.0,
+    "nx": 100,
+    "nt": 1000,
+    "alpha": 0.01,
+    "initial_temp": 0.0,
+    "boundary_left": 100.0,
+    "boundary_right": 0.0,
+    "output_file": "output.txt"
+}
